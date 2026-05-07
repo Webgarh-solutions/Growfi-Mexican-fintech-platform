@@ -1,0 +1,877 @@
+.center-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #4A90E2;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: bold;
+}
+
+.bar-with-circle {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 30px;
+    position: relative;
+    margin-top: 50px !important;
+}
+
+.bar-with-circle .left-bar-number {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: red;
+    width: 70px;
+    text-align: center;
+    position: absolute;
+    left: 33%;
+    top: -40px;
+}
+
+.bar-with-circle .right-bar-number {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: rgb(4, 190, 4);
+    width: 70px;
+    text-align: center;
+    position: absolute;
+    right: 33%;
+    top: -40px
+}
+
+.bar-with-circle .center-circle-wrapper {
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 576px) {
+    .bar-with-circle {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .bar-with-circle .center-circle-wrapper {
+        position: static;
+        transform: none;
+        margin-bottom: 10px;
+    }
+
+    /*.bar-with-circle .left-bar-number {
+        left: 22%;
+    }
+
+    .bar-with-circle .right-bar-number {
+        right: 22%;
+    }*/
+}
+@media screen and (max-width: 480px){
+    .bar-with-circle .left-bar-number {
+        left: 22%;
+    }
+
+    .bar-with-circle .right-bar-number {
+        right: 22%;
+    }
+}
+
+.act-date p {
+    color: rgb(4, 190, 4);
+    margin: 0px;
+}
+
+/* Accordian section */
+.custom-history-section {
+    padding: 0px 20px;
+}
+
+hr.border-line {
+    border: 2px solid #fff;
+}
+
+/* .accordion-body {
+            background: #e5e5e5;
+        } */
+
+.accordion-button {
+    /* background: #e5e5e5 !important; */
+    background: #fff;
+    border: 0px;
+}
+
+/* Rotate icon on open */
+.accordion-button:not(.collapsed) .rotate-icon {
+    transform: rotate(180deg);
+    transition: transform 0.3s ease;
+}
+
+.accordion-button .rotate-icon {
+    transition: transform 0.3s ease;
+}
+
+.inside-acc {
+    align-items: center;
+    padding: 15px 0px;
+    justify-content: space-around;
+}
+
+.deficient.active .badge-name {
+    background: rgb(220, 53, 69);
+}
+
+.regular-btn.active .badge-name {
+    background: #eb9801;
+}
+
+.bueno.active .badge-name {
+    background: rgb(21, 125, 77);
+}
+
+.regular-btn.active .badge-name, .deficient.active .badge-name, .bueno.active .badge-name{
+    /* background: #eb9801; */
+    padding: 8px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #fff;
+    margin-bottom: 16px;
+    display: inline-block;
+    text-transform: lowercase;
+}
+
+/*.regular-btn a {
+    background: #eb9801;
+    padding: 8px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #fff;
+    margin-bottom: 16px;
+    display: inline-block;
+    text-transform: lowercase;
+}*/
+.regular-btn a::first-letter {
+    text-transform: capitalize;
+}
+
+@media screen and (min-width: 500px) {
+    .inside-acc .col-auto {
+        flex: 1;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .accordion-body p {
+        font-size: 12px !important;
+    }
+
+    .regular-btn a {
+        padding: 4px 8px;
+        font-size: 12px;
+        display: inline-block;
+    }
+
+    button.accordion-button p {
+        font-size: 16px !important;
+    }
+
+    .dudas-text p {
+        font-size: 12px;
+    }
+
+    .aclara-btn a {
+        padding: 5px 10px !important;
+        font-size: 12px;
+    }
+
+    .act-date p {
+        font-size: 12px;
+    }
+
+    .guard {
+        font-size: 12px;
+    }
+}
+
+.card.card-body.muybueno-content {
+    max-width: 933px;
+    margin: auto;
+}
+
+.tab-heading {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+p.text-start {
+    width: 100%;
+    margin-bottom: 0px;
+    font-size: 20px;
+}
+
+.deficient p {
+    font-weight: 300;
+}
+
+.bueno p {
+    font-weight: 300;
+}
+
+/*.regular-btn p {
+    font-weight: 500;
+    color: red;
+}*/
+
+p.text-percentage {
+    width: 30%;
+    margin: 0;
+    color: #eb9801;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.muybueno-section i {
+    background: #09cfbd;
+    color: #fff;
+    border-radius: 100px;
+    font-size: 15px !important;
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.regular-percentage p {
+    font-weight: 700;
+}
+
+button.accordion-button p {
+    font-size: 20px;
+}
+
+.col-auto.main-cuentas {
+    text-align: left;
+    max-width: 60% !important;
+    width: 100% !important;
+}
+.col-auto.main-percent {
+    text-align: left;
+    max-width: 30%;
+    width: 100% !important;
+}
+.col-auto.muybueno-clickable {
+    max-width: 20%;
+    width: 100% !important;
+}
+
+/* 9th june 2025 */
+.accordion-body .collapse.show tr td div.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px !important;
+    padding-left: 0px !important;
+}
+.card.card-body.muybueno-content tr td {
+    width: 50%;
+    text-align: left;
+    font-size: 14px;
+    line-height: 28px;
+}
+:root .display-credit-report {
+    padding: 0px !important;
+}
+section.custom-history-section {
+    padding-inline: 0px !important;
+}
+.custom-history-section .container {
+    background: #ffffff;
+}
+hr.border-line {
+    border: none !important;
+}
+button.accordion-button p {
+    font-size: 16px;
+    margin: 0;
+}
+button.accordion-button p.text-start {
+    font-weight: 300 !important;
+}
+p.text-percentage {
+    font-weight: 500 !important;
+    font-size: 16px !important;
+}
+.inside-acc .active p {
+    text-transform: lowercase;
+}
+.inside-acc .active p::first-letter {
+    text-transform: uppercase;
+}
+.bueno p{
+    text-transform: lowercase;
+}
+.bueno p::first-letter {
+    text-transform: capitalize;
+}
+.regular-percentage p {
+    font-weight: 400;
+}
+.cuentas p {
+    text-transform: lowercase;
+    font-weight: 400;
+}
+.cuentas p::first-letter {
+    text-transform: capitalize;
+}
+/*h2#secondNestedHeadingOne1 p {
+    font-weight: 300;
+    margin-bottom: 0px !important;
+}*/
+.fico-chart p {
+    margin: 0;
+}
+.custom-history-section .container h2 {
+    margin-bottom: 0px !important;
+}
+.card.card-body.muybueno-content {
+    padding: 20px !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body > .inside-acc .main-percent {
+    text-align: right;
+}
+
+/* End */
+
+/* Bottom Section */
+.after-accordian-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0px;
+}
+
+.aclara-btn a {
+    background: #00d942d6;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.dudas-text p {
+    margin: 0;
+}
+
+button.accordion-button p {
+    color: #000;
+}
+
+
+.arc-container {
+    width: 160px;
+    height: 160px;
+    margin: 0px auto;
+}
+
+svg {
+    width: 100%;
+    height: 100%;
+}
+
+.arc,
+.track {
+    fill: none;
+    stroke-width: 20;
+    stroke-linecap: round;
+}
+
+.track {
+    stroke: #eee;
+}
+
+.arc {
+    stroke: url(#grad);
+}
+
+.score-label {
+    font-size: 28px;
+    fill: #333;
+    font-weight: 500;
+}
+
+.score-value {
+    font-size: 60px;
+    font-weight: bold;
+    fill: #333;
+}
+
+.arc-container {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.score-label {
+  fill: #333;
+}
+
+.score-value {
+  fill: #000;
+  font-family: sans-serif;
+}
+
+
+.dcrHeader {
+    display: flex;
+    justify-content: space-between;
+}
+.dcrHeader,
+.dcrMid {
+    margin-bottom: 50px;
+}
+.dcrHeader .dcrHeaderLeft h2 {
+    font-size: 24px;
+    color: #000;
+    text-align: left;
+    line-height: normal;
+    margin-bottom: 0;
+}
+.dcrHeader .dcrHeaderLeft span {
+    font-size: 14px;
+    line-height: normal;
+    color: #4c4c4c;
+    font-weight: 400;
+}
+.dcrHeader .dcrHeaderRight div {
+    text-align: left;
+}
+.dcrHeader .dcrHeaderRight label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #4c4c4c;
+    font-weight: 500;
+}
+.dcrHeader .dcrHeaderRight input[type="date"] {
+    padding: 7px 10px;
+    font-size: 14px;
+    color: #838383;
+    min-width: 160px;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+}
+.dcrHeader .dcrHeaderRight button {
+  width: 27px;
+  height: 27px;
+  border-radius: 6px !important;
+  border: 1px solid #cacaca;
+  background: #fff;
+  padding: 6px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dcrHeader .dcrHeaderRight > div {
+    margin-bottom: 0 !important;
+    align-items: end;
+}
+.dcrHeader .dcrHeaderRight button svg {
+    width: 17px;
+}
+.dcrMid {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    gap: 30px;
+    align-items: center;
+}
+.dcrMid .dcrMidRight {
+    border-radius: 6px;
+    background: #FFFBEA;
+    padding: 30px;
+}
+.dcrMid .dcrMidRight .dcrMidRightInner {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem p,
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem p a {
+    font-size: 16px;
+    font-weight: 500;
+    color: #4c4c4c !important;
+}
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem button {
+    background: transparent;
+    color: #4c4c4c;
+    padding: 0;
+    border: none;
+    text-align: left;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem button svg {
+    width: 24px;
+    height: 25px;
+}
+.dcrMid .dcrMidLeft > h2,
+.dcrMid .dcrMidLeft > p {
+    /* display: none; */
+}
+.dcrMid .dcrMidLeft .dcrMidGraph {
+    max-width: 280px;
+}
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem p a {
+    color: #4c4c4c;
+}
+.dcrMid .dcrMidLeft .dcrMidLeftComment h2 {
+    font-size: 22px;
+    margin-bottom: 0 !important;
+    font-weight: 500 !important;
+}
+.dcrMid .dcrMidLeft .dcrMidLeftComment p {
+    margin-bottom: 0 !important;
+    font-size: 13px;
+}
+.dcrMid .dcrMidLeft .dcrMidLeftComment h2,
+.dcrMid .dcrMidLeft .dcrMidLeftComment p {
+    color: #4c4c4c;
+}
+section.custom-history-section > .container > hr.border-line {
+    display: none;
+}
+.custom-history-section .accordion {
+    margin-top: 20px;
+}
+.custom-history-section .container h2 {
+    margin-bottom: 0px !important;
+    font-size: 28px;
+    color: #4c4c4c;
+}
+.custom-history-section .accordion .accordion-item h2 button p {
+    font-size: 16px;
+    font-weight: 400 !important;
+    color: #4c4c4c !important;
+}
+.custom-history-section .accordion .accordion-item h2 button p.text-percentage {
+    font-weight: 600 !important;
+    color: #000 !important;
+}
+.custom-history-section .accordion .accordion-item h2 button p.text-percentage.text-danger {
+    color: red !important;
+}
+.custom-history-section .accordion .accordion-item h2 button p.text-percentage.text-warning {
+    color: orange !important;
+}
+.custom-history-section .accordion .accordion-item h2 button p.text-percentage.text-success {
+    color: green !important;
+}
+.custom-history-section .accordion .accordion-item h2 button:not(.collapsed),
+.custom-history-section .accordion .accordion-item h2 button:hover,
+.custom-history-section .accordion .accordion-item h2 button:focus {
+    background: #f1f1f1 !important;
+    box-shadow: none !important;
+}
+.custom-history-section .accordion .accordion-item {
+    border-color: #f1f1f1 !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse {
+    padding: 20px;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body {
+    padding: 0;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc {
+    padding: 0;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient p,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn p,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno p {
+    font-size: 16px !important;
+    margin: 0 !important;
+    color: #4C4C4C !important;
+    font-weight: 400;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient p.badge-name,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn p.badge-name,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno p.badge-name {
+    font-weight: 600;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient p.badge-name {
+    color: red !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn p.badge-name {
+    color: orange !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno p.badge-name {
+    color: green !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient.active p.badge-name {
+    background: red !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn.active p.badge-name {
+    background: orange !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno.active p.badge-name {
+    background: green !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient.active p.badge-name,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn.active p.badge-name,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno.active p.badge-name {
+    color: #fff !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc * {
+    font-size: 16px;
+    vertical-align: middle;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc p {
+    margin: 0 !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .main-cuentas,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .main-percent,
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .muybueno-clickable {
+    padding-block: 5px;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .muybueno-clickable .muybueno-section {
+    text-align: right;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body > .inside-acc {
+    border-top: 1px solid #f1f1f1;
+    padding-block: 15px;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td {
+    border: 1px solid #f4f4f4;
+    padding: 15px;
+    font-size: 13px;
+    color: #4c4c4c;
+    line-height: normal;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td > .grid {
+    padding: 0 !important;
+    gap: 15px 10px !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td > .grid > .text-center {
+    width: calc(100% / 5 - 8px) !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content {
+    margin-bottom: 20px;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .alert {
+    justify-content: flex-start !important;
+}
+.custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td > .grid > .text-center > div:last-child {
+    font-size: 10px !important;
+    letter-spacing: 0.5px;
+    line-height: 1;
+}
+.chartDateAndAction {
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block: 30px;
+    font-weight: 500;
+    color: #4c4c4c;
+}
+.chartDateAndAction a {
+    display: inline-flex;
+    background: #f4f4f4;
+    padding: 10px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.chartDateAndAction a:hover {
+    background: #4c4c4c;
+    color: #fff;
+}
+.chartDateAndAction {
+  display: flex;
+  align-content: center;
+  margin-block: 20px;
+  border: 1px solid #d9d9d9;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.chartDateAndAction a {
+  margin-left: auto;
+}
+
+.chartDateAndAction a {
+    margin-left: auto;
+    padding: 0;
+    background: none !important;
+    border: none;
+    color: #4c4c4c !important;
+}
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem a:hover,
+.dcrMid .dcrMidRight .dcrMidRightInner .dcrMidRightItem button:hover,
+.chartDateAndAction a:hover {
+    color: #0d6efd !important;
+}
+@media (max-width: 767px) {
+    .display-credit-report.container,
+    .custom-history-section .container {
+        max-width: 100%;
+    }
+}
+@media (max-width: 749px) {
+    .dcrHeader {
+        display: flex;
+        justify-content: unset;
+        flex-direction: column;
+        align-items: center;
+    }
+    .dcrMid {
+        grid-template-columns: 1fr;
+    }
+    .dcrHeader .dcrHeaderRight input[type="date"] {
+        min-width: 130px;
+    }
+    .dcrHeader .dcrHeaderRight > div {
+        gap: 10px !important;
+    }
+    .dcrMid .dcrMidLeft .dcrMidGraph {
+        max-width: 250px;
+    }
+    .dcrHeader,
+    .dcrMid {
+        margin-bottom: 30px;
+    }
+    .dcrHeader { 
+        gap: 20px;
+    }
+    .dcrHeader .dcrHeaderLeft * {
+        text-align: left !important;
+    }
+    .dcrMid .dcrMidLeft .dcrMidLeftComment {
+        margin-top: 10px;
+    }
+    .dcrMid .dcrMidRight {
+        padding: 20px;
+    }
+    .dcrMid .dcrMidRight .dcrMidRightInner {
+        gap: 10px;
+    }
+    .custom-history-section .container {
+        padding: 0 !important;
+    }
+    .custom-history-section .container h2 {
+        font-size: 22px;
+        color: #4c4c4c;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse {
+        padding: 15px;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body > .inside-acc .col-auto.muybueno-clickable {
+        padding: 0;
+        max-width: 21px;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body > .inside-acc > .col-auto {
+        padding-block: 0px;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient p, .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn p, .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno p {
+        font-size: 15px !important;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td {
+        border: none;
+        padding: 0;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content tr {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+        gap: 2px;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td:first-child {
+        font-weight: 500;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td > .grid {
+        margin-top: 5px;
+    }
+    .custom-history-section .accordion .accordion-item h2 button p {
+        font-size: 14px !important;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .deficient p, .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .regular-btn p, .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .inside-acc .bueno p {
+        font-size: 14px !important;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .alert {
+        text-align: left !important;
+    }
+    .custom-history-section .container h2 {
+        font-size: 20px;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td {
+        width: 100%;
+    }
+    .custom-history-section .accordion .accordion-item .accordion-collapse .accordion-body .muybueno-content table td > .grid > .text-center {
+        width: calc(100% / 4 - 8px) !important;
+    }
+    .chartDateAndAction {
+        font-size: 14px;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* tumahhre hi rahe ge */
+
+.dcrHeader .dcrHeaderRight {
+  width: 430px;
+}
+.dcrHeaderLeft {
+  text-align: left !important;
+}
+.dcrHeader .dcrHeaderLeft h2 {
+    margin-bottom: 8px;
+}
+.dcrHeader .dcrHeaderRight > div > div:last-child > label, .dcrHeader .dcrHeaderRight > div > div:last-child br {
+  display: none !important;
+}
+.dcrHeader .dcrHeaderRight select {
+  background: #fff;
+  border: 1px solid #cacaca;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+  -webkit-appearance: auto;
+  height: auto;
+  width: auto;
+  min-width: 100px;
+}
+
+.dcrMidLeft {
+  max-width: 280px;
+}
+
+@media (max-width: 445px) {
+    .dcrHeader .dcrHeaderRight > div {
+        align-items: flex-end !important;
+        justify-content: flex-start !important;
+        flex-wrap: wrap;
+    }
+    .dcrHeader {
+        display: flex;
+        justify-content: unset;
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    .dcrHeader .dcrHeaderRight {
+      width: 100%;
+    }
+}

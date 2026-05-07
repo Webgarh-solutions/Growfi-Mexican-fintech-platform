@@ -1,0 +1,91 @@
+{
+    "parisienne": {
+        "normal": "parisienne_normal_99896e3b66df212b6c9df3c433aab683"
+    },
+    "eicons": {
+        "normal": "eicons_normal_727e499257b5981303c343815effc436"
+    },
+    "star": {
+        "normal": "star_normal_9023dfcea05787e217f42eb38a98991f"
+    },
+    "woocommerce": {
+        "normal": "woocommerce_normal_1c1f4423348937864f4dba0f4665604d"
+    },
+    "montserrat": {
+        "100_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_100_italic_f771a68fe353fe068adc1aa12a18a87f",
+        "200_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_200_italic_1d43a5ddadbe9ecad5463c7650b7d2b9",
+        "300_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_300_italic_64a2f42bc223506d3c437801423af717",
+        "italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_italic_ffdc7f088d7d7e0016d5034e618560f8",
+        "500_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_500_italic_742f8b9ad9f12c520a697310565925ac",
+        "600_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_600_italic_445e9a10f4cefd4adef1ce104b92d3bf",
+        "bold_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_bold_italic_317171ae839dd0d57b6ffe6c8cd3935c",
+        "800_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_800_italic_cb5f4847a12d7ca9c2b86ce2e9f63333",
+        "900_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_900_italic_57daa7d87c82f9c205c158c4254884e0",
+        "100": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_100_971902c57ecb3d3cb5f56e281de35a73",
+        "200": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_200_27b0fcc67a452d3936cd659e738e48bf",
+        "300": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_300_244b6b42642ebc91ebaa22decbf16191",
+        "normal": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_normal_0a82c580487c3ab5fee63e7f9b60f3f3",
+        "500": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_500_4215c826dbb020729009212e9b621144",
+        "600": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_600_78ffe211b9c1a9ecc54d176954a2889f",
+        "bold": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_bold_629e71940f11098ade299cc55f80363d",
+        "800": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/montserrat_800_8470bfc253b5e154cdf18175b3f37c23",
+        "900": "montserrat_900_a14aa5fa76202380dcf0d3aad6f35cfb"
+    },
+    "raleway": {
+        "100_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_100_italic_db482a3b03d2830f44fee74595c8c84c",
+        "200_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_200_italic_10e70e4f9a5a31b8248ad3900b080312",
+        "300_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_300_italic_263fd7e98cc2ef1f84d373151d9b9296",
+        "italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_italic_d8c738e3e98b2bc52b4ffd1f382456b3",
+        "500_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_500_italic_cfdda1fb0cc134f1a88fa54cf2f91793",
+        "600_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_600_italic_40ae3bd32eec4a1cd1b925034dba5c4a",
+        "bold_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_bold_italic_0ac0196d901fa5c5c781defdb46c620f",
+        "800_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_800_italic_113943b3ebeb47a8b52fdc3aa2af5a2a",
+        "900_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_900_italic_d9d7078f87acee8e741df40379da733e",
+        "100": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_100_19d6175205ce7a6195ce3c34cb0a6612",
+        "200": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_200_bb4b87ef759efaa8c2c9db5e0bfb29aa",
+        "300": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_300_03f1220312a8a49d56752227abd09b6c",
+        "normal": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_normal_3fc5eee72db562370e3a32337da4d6f1",
+        "500": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_500_b8a76f5d29584d4e90f55feea0349c86",
+        "600": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_600_680162e22c2503082b6c31a243da744a",
+        "bold": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_bold_e878667000f96d9e51dcca4bb7e59ed4",
+        "800": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/raleway_800_2f5baa15da325e09e6ec68e716a9c1a6",
+        "900": "raleway_900_8bae1332c95293c81ecdb766a783efa6"
+    },
+    "roboto": {
+        "100_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_100_italic_f11cf67fa184ec5467ecdf37c629d86f",
+        "300_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_300_italic_60fd1c5c48964f53c185886d78f6dd92",
+        "italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_italic_d5c10dd70a66238a4d11751aca1ac2f6",
+        "500_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_500_italic_cb3389574fec6f0962ed3b8e8df3657a",
+        "bold_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_bold_italic_3c4c982d93d98be963531fd17b72c633",
+        "900_italic": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_900_italic_88fdfb383ea3335a2ea849c31af79315",
+        "100": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_100_d876775dd3daf87873e6dd250e9c4c9e",
+        "300": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_300_21960201651f2ea862182ff34dfd5ead",
+        "normal": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_normal_9fa47a070a8b30b595086d70bb7ac78c",
+        "500": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_500_d0dcda9e813eb9b854a1cc044831f6fe",
+        "bold": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_bold_3d0ad20d45ace845335f9e6c390a09d9",
+        "900": "roboto_900_509a5e5b153550862359e315131088d5"
+    },
+    "roboto slab": {
+        "100": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_100_753a559bb7c80c25ff2bdd4b05f30398",
+        "200": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_200_0d1848d4b385430321fc31622d6a721b",
+        "300": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_300_679eb1bc258dcd04c29eb346eabd953c",
+        "normal": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_normal_27b678aafcceecce672c80f831c062f3",
+        "500": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_500_af239ed07245d79bb8ed5115c793172d",
+        "600": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_600_8beef3d8e9e7077f09c57b2b3fce3041",
+        "bold": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_bold_0df032a8210ed7036e2d850e606813f5",
+        "800": "\/home\/staging_portalprepellther\/www\/wp-content\/themes\/hello-elementor-child\/dompdf-pp\/vendor\/dompdf\/dompdf\/lib\/fonts\/roboto_slab_800_f7c5be001b61625f68fdd8eb754d1d5f",
+        "900": "roboto_slab_900_f0930bb0eb0a9554c800bff0f8d4c960"
+    },
+    "font awesome 5 free": {
+        "900": "font_awesome_5_free_900_b254e3668a2336a4cd3b1d102f5189de"
+    },
+    "font awesome 5 brands": {
+        "normal": "font_awesome_5_brands_normal_6771e11e12fedc9f62dc15c2b19efedc"
+    },
+    "opensans-regular": {
+        "normal": "opensans_regular_normal_5635479e92be9e1050afa2fc9c6bfffc"
+    },
+    "parisienne' regular": {
+        "normal": "parisienne__regular_normal_5635479e92be9e1050afa2fc9c6bfffc"
+    }
+}
